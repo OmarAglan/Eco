@@ -321,8 +321,16 @@ duplicating shell parsing or build semantics inside the IDE.
       build and run a Takween project
       ([run 47533389343](https://github.com/OmarAglan/Qalam-IDE/actions/runs/47533389343));
       the same test passes locally on Windows against the installed tools.
-      Remaining: stopping a run from the panel without leaving child
-      processes, output parity with standalone ArbSh, the Windows CI job,
+      Stopping ArbSh from the panel leaves no child process: ArbSh
+      `94753c2` cancels the running command and its jobs on `SIGTERM` (and
+      on `Ctrl + C` in its console host), Qalam `37c4a42` gives it time to
+      do so on Linux, and killing it on Windows closes its Job Objects;
+      ArbSh's host test covers both platforms
+      ([run 47539719791](https://github.com/RuqoomTech/ArbSh/actions/runs/47539719791))
+      and Qalam's panel test passes in
+      [run 47540516861](https://github.com/OmarAglan/Qalam-IDE/actions/runs/47540516861)
+      and locally on Windows.
+      Remaining: output parity with standalone ArbSh, the Windows CI job,
       PTY/ConPTY hosting, and Tab completion and full-screen programs
       inside Qalam.
 - [x] Package ArbSh independently; add it to Baa-Developer-Kit only after its
