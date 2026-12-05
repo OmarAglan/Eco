@@ -315,8 +315,16 @@ duplicating shell parsing or build semantics inside the IDE.
       the system shell without it
       ([run 44123656174](https://github.com/OmarAglan/Qalam-IDE/actions/runs/44123656174)).
       ArbSh `effd5f2` keeps its output in logical order on pipes so Qt's
-      BiDi shows it correctly. Remaining: PTY/ConPTY hosting, and Tab
-      completion and full-screen programs inside Qalam.
+      BiDi shows it correctly. Qalam `1b48ab4` starts the console in the
+      open folder, and its Linux CI job builds Baa, Nazm, Takween, and ArbSh
+      at ArbSh's pins and runs `تشغيل` through ArbSh in Qalam's panel to
+      build and run a Takween project
+      ([run 47533389343](https://github.com/OmarAglan/Qalam-IDE/actions/runs/47533389343));
+      the same test passes locally on Windows against the installed tools.
+      Remaining: stopping a run from the panel without leaving child
+      processes, output parity with standalone ArbSh, the Windows CI job,
+      PTY/ConPTY hosting, and Tab completion and full-screen programs
+      inside Qalam.
 - [x] Package ArbSh independently; add it to Baa-Developer-Kit only after its
       standalone install/upgrade/repair/uninstall gates pass. ArbSh
       `0d36178` builds an Inno Setup installer with the shared Eco helpers
