@@ -330,7 +330,13 @@ duplicating shell parsing or build semantics inside the IDE.
       and Qalam's panel test passes in
       [run 47540516861](https://github.com/OmarAglan/Qalam-IDE/actions/runs/47540516861)
       and locally on Windows.
-      Remaining: output parity with standalone ArbSh, the Windows CI job,
+      Output parity holds: Qalam `7993e2b` runs a Takween project with
+      `arbsh --command "تشغيل; رمز-الخروج"` and requires the panel to show
+      that output verbatim, including exit code 3 through ArbSh `4f43a46`'s
+      new `رمز-الخروج`
+      ([run 47652313276](https://github.com/OmarAglan/Qalam-IDE/actions/runs/47652313276),
+      and locally on Windows).
+      Remaining: the Windows CI job,
       PTY/ConPTY hosting, and Tab completion and full-screen programs
       inside Qalam.
 - [x] Package ArbSh independently; add it to Baa-Developer-Kit only after its
