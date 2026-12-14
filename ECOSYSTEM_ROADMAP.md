@@ -298,8 +298,12 @@ duplicating shell parsing or build semantics inside the IDE.
       [v0.9.0](https://github.com/RuqoomTech/ArbSh/releases/tag/v0.9.0)
       (`46f68ef`, unsigned). Background jobs ship in
       [v0.9.1](https://github.com/RuqoomTech/ArbSh/releases/tag/v0.9.1)
-      (`effd5f2`, unsigned), which the kit packages at `62f8616` in
-      [run 44127126999](https://github.com/OmarAglan/Baa-Developer-Kit/actions/runs/44127126999).
+      (`effd5f2`, unsigned). Console-host `Ctrl + C`/`SIGTERM` cancellation
+      and `رمز-الخروج` ship in
+      [v0.9.2](https://github.com/RuqoomTech/ArbSh/releases/tag/v0.9.2)
+      (`c49665b`, unsigned, [run 49290978596](https://github.com/RuqoomTech/ArbSh/actions/runs/49290978596)),
+      which the kit packages at `dd5d9e2` in
+      [run 49292810534](https://github.com/OmarAglan/Baa-Developer-Kit/actions/runs/49292810534).
 - [x] Make `تشغيل` invoke Baa single-file workflows and Takween projects through
       their public CLIs while preserving their exit codes and diagnostics.
       Single files compile with `baa -o` into a private temporary directory;

@@ -241,19 +241,19 @@
       "id": "arbsh",
       "path": "ArbSh",
       "repository": "RuqoomTech/ArbSh",
-      "version": "0.9.1",
+      "version": "0.9.2",
       "version_source": "README.md",
-      "revision": "effd5f2d4c1692e05fed48d6392eb718a5e998d9",
+      "revision": "c49665b5d9db5da7a741e8ac726796f5207266c7",
       "role": "arabic-first-shell-and-terminal-host",
       "pending_gates": [
-        "Qalam-hosted parity and remaining arbsh-host-v1 acceptance items"
+        "arbsh-host-v1 gate item 3 inside Qalam: PTY/ConPTY hosting for Tab completion, resize, and full-screen programs"
       ],
       "verification": {
-        "state": "v0.9.1-released-cross-platform-ci-verified-background-jobs-optional-kit-component",
+        "state": "v0.9.2-released-cross-platform-ci-verified-host-cancellation-optional-kit-component",
         "receipt": {
-          "run_url": "https://github.com/RuqoomTech/ArbSh/actions/runs/44123603399",
-          "verified_revision": "effd5f2d4c1692e05fed48d6392eb718a5e998d9",
-          "verified_at": "2026-11-17"
+          "run_url": "https://github.com/RuqoomTech/ArbSh/actions/runs/49290978596",
+          "verified_revision": "c49665b5d9db5da7a741e8ac726796f5207266c7",
+          "verified_at": "2026-12-14"
         }
       },
       "provides": [
@@ -279,6 +279,9 @@
         "arbsh-multiline-input-v1-cross-platform-verified",
         "arbsh-background-jobs-v1-cross-platform-verified",
         "arbsh-pipe-hosted-interactive-v1-cross-platform-verified",
+        "arbsh-host-cancellation-v1-cross-platform-verified",
+        "arbsh-last-exit-code-v1-cross-platform-verified",
+        "arbsh-qalam-pipe-hosted-run-v1-cross-platform-ci-verified",
         "arbsh-host-v1-surface-cross-platform-verified",
         "arbsh-standalone-installer-v1-cross-platform-verified",
         "eco-arabic-text-corpus-v1-planned"
@@ -294,7 +297,7 @@
       "repository": "OmarAglan/Baa-Developer-Kit",
       "version": "0.6.0",
       "version_source": "scripts/Build-DeveloperKitInstaller.ps1",
-      "revision": "62f8616793c0784b8a1e090f358b2106edc82641",
+      "revision": "dd5d9e239da8e607a550e6eee66dcaaee59ee59f",
       "role": "offline-installer-orchestrator",
       "pending_gates": [
         "Authenticode signing chain"
@@ -302,9 +305,9 @@
       "verification": {
         "state": "windows-ci-lifecycle-verified-optional-arbsh-signing-pending",
         "receipt": {
-          "run_url": "https://github.com/OmarAglan/Baa-Developer-Kit/actions/runs/44127126999",
-          "verified_revision": "62f8616793c0784b8a1e090f358b2106edc82641",
-          "verified_at": "2026-11-17"
+          "run_url": "https://github.com/OmarAglan/Baa-Developer-Kit/actions/runs/49292810534",
+          "verified_revision": "dd5d9e239da8e607a550e6eee66dcaaee59ee59f",
+          "verified_at": "2026-12-14"
         }
       },
       "provides": [
