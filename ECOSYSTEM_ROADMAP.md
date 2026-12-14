@@ -336,9 +336,15 @@ duplicating shell parsing or build semantics inside the IDE.
       new `رمز-الخروج`
       ([run 47652313276](https://github.com/OmarAglan/Qalam-IDE/actions/runs/47652313276),
       and locally on Windows).
-      Remaining: the Windows CI job,
-      PTY/ConPTY hosting, and Tab completion and full-screen programs
-      inside Qalam.
+      Qalam `e576e13` runs the same four tests on Windows in CI, building
+      Baa, Nazm, and Takween with MSYS2 UCRT64 as ArbSh's CI does (Baa-linked
+      programs fail against Qt's MSVCRT MinGW 13.1 with an undefined
+      `_pei386_runtime_relocator`)
+      ([run 49280882911](https://github.com/OmarAglan/Qalam-IDE/actions/runs/49280882911)),
+      so ArbSh `0aca748` ticks host gate items 5 and 6. The same commit adds
+      ccache, a cached Qt, and superseded-run cancellation to Qalam's CI.
+      Remaining: PTY/ConPTY hosting, and Tab completion and full-screen
+      programs inside Qalam (gate item 3).
 - [x] Package ArbSh independently; add it to Baa-Developer-Kit only after its
       standalone install/upgrade/repair/uninstall gates pass. ArbSh
       `0d36178` builds an Inno Setup installer with the shared Eco helpers
