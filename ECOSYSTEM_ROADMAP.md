@@ -404,6 +404,17 @@ C++, Qt, and freestanding C to share one runtime library.
 - [ ] Label unsupported Unicode/OpenType behavior honestly in each consumer;
       passing a bounded subset must not be described as full conformance.
 
+Progress: ArbSh owns the draft corpus in
+[`corpus/eco-arabic-text-corpus-v1`](https://github.com/RuqoomTech/ArbSh/tree/main/corpus/eco-arabic-text-corpus-v1)
+(draft.2) with grapheme, cursor, selection, shaping, bidi, and clipboard cases;
+ArbSh passes every case
+([run 49505741269](https://github.com/RuqoomTech/ArbSh/actions/runs/49505741269)
+at `d0322ec`). Clipboard cases list the texts ArbSh draws as the same row, since
+a host holding only rows cannot tell them apart. Qalam's terminal panel passes
+every clipboard case
+([run 49506011284](https://github.com/OmarAglan/Qalam-IDE/actions/runs/49506011284)
+at `f37a2aa`). Wrapping and path cases remain before the `1.0.0` freeze.
+
 **Gate:** every consumer reports the same logical behavior for its declared
 subset, while renderer-specific pixel output remains independently validated.
 
