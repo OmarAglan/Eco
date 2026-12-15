@@ -395,25 +395,28 @@ child process after cancellation.
 **Outcome:** Arabic text quality improves consistently without forcing C#,
 C++, Qt, and freestanding C to share one runtime library.
 
-- [ ] Freeze `eco-arabic-text-corpus-v1` as logical input plus expected cursor,
+- [x] Freeze `eco-arabic-text-corpus-v1` as logical input plus expected cursor,
       selection, grapheme, bidi, shaping, wrapping, clipboard, and path results.
-- [ ] Make ArbSh the corpus owner and reference terminal implementation.
+- [x] Make ArbSh the corpus owner and reference terminal implementation.
 - [ ] Consume applicable hosted fixtures in Qalam and Pyramid-Engine.
 - [ ] Define an explicitly bounded framebuffer/console subset for PyramidOS
       after its existing Arabic console milestone opens.
 - [ ] Label unsupported Unicode/OpenType behavior honestly in each consumer;
       passing a bounded subset must not be described as full conformance.
 
-Progress: ArbSh owns the draft corpus in
-[`corpus/eco-arabic-text-corpus-v1`](https://github.com/RuqoomTech/ArbSh/tree/main/corpus/eco-arabic-text-corpus-v1)
-(draft.2) with grapheme, cursor, selection, shaping, bidi, and clipboard cases;
-ArbSh passes every case
-([run 49505741269](https://github.com/RuqoomTech/ArbSh/actions/runs/49505741269)
-at `d0322ec`). Clipboard cases list the texts ArbSh draws as the same row, since
-a host holding only rows cannot tell them apart. Qalam's terminal panel passes
-every clipboard case
+Progress: ArbSh owns the corpus in
+[`corpus/eco-arabic-text-corpus-v1`](https://github.com/RuqoomTech/ArbSh/tree/main/corpus/eco-arabic-text-corpus-v1),
+frozen at `1.0.0` with grapheme, cursor, selection, shaping, bidi, clipboard,
+wrapping, and path cases; ArbSh passes every case
+([run 49527462292](https://github.com/RuqoomTech/ArbSh/actions/runs/49527462292)
+at `3897037`). Wrapping cuts logical lines before reordering and keeps each row
+in its paragraph's direction; paths draw each segment on its own so neighbouring
+Arabic segments keep their order. ArbSh's console host now does both. Clipboard
+cases list the texts ArbSh draws as the same row, since a host holding only rows
+cannot tell them apart. Qalam's terminal panel passes every clipboard case
 ([run 49506011284](https://github.com/OmarAglan/Qalam-IDE/actions/runs/49506011284)
-at `f37a2aa`). Wrapping and path cases remain before the `1.0.0` freeze.
+at `f37a2aa`). Qalam's editor and Pyramid-Engine have not consumed their cases
+yet.
 
 **Gate:** every consumer reports the same logical behavior for its declared
 subset, while renderer-specific pixel output remains independently validated.

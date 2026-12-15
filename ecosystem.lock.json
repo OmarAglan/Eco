@@ -243,17 +243,16 @@
       "repository": "RuqoomTech/ArbSh",
       "version": "0.9.3",
       "version_source": "README.md",
-      "revision": "182487fadbc9971380ae41381294a7b8bb40f05b",
+      "revision": "38970376adde233b6c7669176fc9ba79d5b552d3",
       "role": "arabic-first-shell-and-terminal-host",
       "pending_gates": [
-        "Authenticode-signed Windows installer",
-        "Freeze eco-arabic-text-corpus-v1 1.0.0 with wrapping and path cases (E2.3)"
+        "Authenticode-signed Windows installer"
       ],
       "verification": {
-        "state": "v0.9.3-released-cross-platform-ci-verified-arbsh-host-v1-complete-default-kit-component-corpus-v1-draft-owner",
+        "state": "v0.9.3-released-cross-platform-ci-verified-arbsh-host-v1-complete-default-kit-component-corpus-v1-owner",
         "receipt": {
-          "run_url": "https://github.com/RuqoomTech/ArbSh/actions/runs/49506978493",
-          "verified_revision": "182487fadbc9971380ae41381294a7b8bb40f05b",
+          "run_url": "https://github.com/RuqoomTech/ArbSh/actions/runs/49527462292",
+          "verified_revision": "38970376adde233b6c7669176fc9ba79d5b552d3",
           "verified_at": "2026-12-15"
         }
       },
@@ -285,7 +284,7 @@
         "arbsh-qalam-pipe-hosted-run-v1-cross-platform-ci-verified",
         "arbsh-host-v1-surface-cross-platform-verified",
         "arbsh-standalone-installer-v1-cross-platform-verified",
-        "eco-arabic-text-corpus-v1-draft-cross-platform-verified"
+        "eco-arabic-text-corpus-v1-1.0.0-cross-platform-verified"
       ],
       "consumes": [
         "compiler-cli-v1-cross-platform-verified",
@@ -602,7 +601,7 @@
     {
       "id": "eco-arabic-text-corpus-v1",
       "owner": "arbsh",
-      "state": "draft-data-contract-owner-verified-qalam-clipboard-consumer-not-shared-runtime-library",
+      "state": "1.0.0-frozen-data-contract-owner-verified-qalam-clipboard-consumer-not-shared-runtime-library",
       "consumers": [
         "qalam",
         "pyramid-engine",
