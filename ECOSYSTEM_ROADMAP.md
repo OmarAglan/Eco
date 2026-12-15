@@ -404,7 +404,7 @@ C++, Qt, and freestanding C to share one runtime library.
 - [ ] Define an explicitly bounded framebuffer/console subset for PyramidOS
       after its Arabic console milestone opens (Arabic shaping in the kernel
       console is outside PyramidOS 0.0.1).
-- [ ] Label unsupported Unicode/OpenType behavior honestly in each consumer;
+- [x] Label unsupported Unicode/OpenType behavior honestly in each consumer;
       passing a bounded subset must not be described as full conformance.
 
 Progress: ArbSh owns the corpus in
@@ -428,6 +428,16 @@ ordered by a bounded UAX #9 subset, and declares one outside its owned subset:
 a caret never rests inside a cluster
 ([run 49535368699](https://github.com/RuqoomTech/Pyramid-Engine/actions/runs/49535368699)
 at `2d8379e`, pinned in the lock).
+
+Each consumer now states what it does not support. ArbSh withdrew its claim of
+complete UAX #9 compliance: its resolved levels match 347,849 of 490,846
+Unicode `BidiTest.txt` cases (70.9%), a figure its conformance report prints and
+guards against regression, and its console shaper covers the 36 basic letters
+and lam-alef only (`df7e299`). Qalam states that Qt and HarfBuzz do its shaping
+and bidi with no conformance claim of its own, and that its terminal panel draws
+cells as programs wrote them (`4d351ca`). Pyramid-Engine's README and roadmap
+already bound its owned subset. PyramidOS states its limits when it opens the
+console subset above.
 
 **Gate:** every consumer reports the same logical behavior for its declared
 subset, while renderer-specific pixel output remains independently validated.
