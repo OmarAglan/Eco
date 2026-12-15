@@ -415,8 +415,11 @@ Arabic segments keep their order. ArbSh's console host now does both. Clipboard
 cases list the texts ArbSh draws as the same row, since a host holding only rows
 cannot tell them apart. Qalam's terminal panel passes every clipboard case
 ([run 49506011284](https://github.com/OmarAglan/Qalam-IDE/actions/runs/49506011284)
-at `f37a2aa`). Qalam's editor and Pyramid-Engine have not consumed their cases
-yet.
+at `f37a2aa`). Qalam's editor passes every grapheme case and every cursor and
+selection case except two it declares and keeps on purpose: backspace removes
+one mark, and an arrow key collapses a selection to its edge
+([run 49528971587](https://github.com/OmarAglan/Qalam-IDE/actions/runs/49528971587)
+at `df3263a`). Pyramid-Engine has not consumed its cases yet.
 
 **Gate:** every consumer reports the same logical behavior for its declared
 subset, while renderer-specific pixel output remains independently validated.
