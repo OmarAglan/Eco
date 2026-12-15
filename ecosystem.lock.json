@@ -113,7 +113,7 @@
       "repository": "OmarAglan/Takween",
       "version": "0.1.0",
       "version_source": "scripts/build_takween.ps1",
-      "revision": "67e25f2fa970bf91df6619f7d94a77efae1420dc",
+      "revision": "a52be83e215239f824653005ea2ccce9ba3dd792",
       "role": "build-dependency-package-workflow",
       "pending_gates": [
         "Registry namespace ownership"
@@ -121,9 +121,9 @@
       "verification": {
         "state": "cross-platform-ci-full-suite-verified-sdk-store-tool-environments-official-packages",
         "receipt": {
-          "run_url": "https://github.com/OmarAglan/Takween/actions/runs/43211076574",
-          "verified_revision": "67e25f2fa970bf91df6619f7d94a77efae1420dc",
-          "verified_at": "2026-11-12"
+          "run_url": "https://github.com/OmarAglan/Takween/actions/runs/49547354540",
+          "verified_revision": "a52be83e215239f824653005ea2ccce9ba3dd792",
+          "verified_at": "2026-12-15"
         }
       },
       "provides": [
