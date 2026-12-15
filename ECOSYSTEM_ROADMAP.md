@@ -424,7 +424,7 @@ selection, shaping, and bidi cases, including the lam-alef ligature and numbers
 ordered by a bounded UAX #9 subset, and declares one outside its owned subset:
 a caret never rests inside a cluster
 ([run 49535368699](https://github.com/RuqoomTech/Pyramid-Engine/actions/runs/49535368699)
-at `2d8379e`; not yet in the lock, whose Pyramid-Engine pin stays at `5b7680d`).
+at `2d8379e`, pinned in the lock).
 
 **Gate:** every consumer reports the same logical behavior for its declared
 subset, while renderer-specific pixel output remains independently validated.

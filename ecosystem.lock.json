@@ -330,24 +330,28 @@
       "repository": "RuqoomTech/Pyramid-Engine",
       "version": "0.6.0-pre-alpha",
       "version_source": "CMakeLists.txt",
-      "revision": "5b7680d65d448b4bcfde47b32b0247862c4f6702",
+      "revision": "2d8379ed7ff69865768b724875fa7483fda686c5",
       "role": "arabic-capable-native-runtime-and-future-baa-scripting-consumer",
       "pending_gates": [
         "Windows vertical slice verification",
         "Hosted ABI and debugger gates for Baa embedding"
       ],
       "verification": {
-        "state": "windows-local-tests-and-visual-typography-verified",
-        "receipt": null
+        "state": "windows-ci-verified-gcc-clang-debug-release-visual-typography-verified-arabic-corpus-consumer",
+        "receipt": {
+          "run_url": "https://github.com/RuqoomTech/Pyramid-Engine/actions/runs/49535368699",
+          "verified_revision": "2d8379ed7ff69865768b724875fa7483fda686c5",
+          "verified_at": "2026-12-15"
+        }
       },
       "provides": [
         "pyramid-cpp-runtime-v0.6-pre-alpha",
-        "pyramid-arabic-text-subset-v0",
+        "pyramid-arabic-text-subset-v0-lam-alef-bounded-uax9",
         "pyramid-ui-v0"
       ],
       "consumes": [
         "baa-embedding-v0-planned",
-        "eco-arabic-text-corpus-v1-planned"
+        "eco-arabic-text-corpus-v1-1.0.0-one-declared-gap"
       ]
     },
     {
@@ -601,7 +605,7 @@
     {
       "id": "eco-arabic-text-corpus-v1",
       "owner": "arbsh",
-      "state": "1.0.0-frozen-data-contract-owner-verified-qalam-clipboard-and-editor-consumer-not-shared-runtime-library",
+      "state": "1.0.0-frozen-data-contract-owner-verified-qalam-clipboard-and-editor-consumer-pyramid-engine-layout-consumer-not-shared-runtime-library",
       "consumers": [
         "qalam",
         "pyramid-engine",
