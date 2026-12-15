@@ -360,7 +360,7 @@
       "repository": "RuqoomTech/PyramidOS",
       "version": "0.0.1-in-development",
       "version_source": "README.md",
-      "revision": "4366209fe690d6a44646273afa39ce8ae001db6a",
+      "revision": "55f524eb5649eb6d1c24c40a7d7cd888359c64bc",
       "role": "deferred-freestanding-consumer",
       "pending_gates": [
         "0.0.1 milestones M1-M6 and real-hardware release gate",
