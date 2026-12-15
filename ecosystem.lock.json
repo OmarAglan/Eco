@@ -243,7 +243,7 @@
       "repository": "RuqoomTech/ArbSh",
       "version": "0.9.3",
       "version_source": "README.md",
-      "revision": "3caeb420d1e96d0bed02e43e43af7b963a66f4d0",
+      "revision": "ef881325afde102c7bb8b7edab84390a4aa75fd9",
       "role": "arabic-first-shell-and-terminal-host",
       "pending_gates": [
         "Authenticode-signed Windows installer"
@@ -251,8 +251,8 @@
       "verification": {
         "state": "v0.9.3-released-cross-platform-ci-verified-arbsh-host-v1-complete-default-kit-component-corpus-v1-owner",
         "receipt": {
-          "run_url": "https://github.com/RuqoomTech/ArbSh/actions/runs/49529609313",
-          "verified_revision": "3caeb420d1e96d0bed02e43e43af7b963a66f4d0",
+          "run_url": "https://github.com/RuqoomTech/ArbSh/actions/runs/49536204058",
+          "verified_revision": "ef881325afde102c7bb8b7edab84390a4aa75fd9",
           "verified_at": "2026-12-15"
         }
       },

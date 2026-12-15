@@ -398,7 +398,7 @@ C++, Qt, and freestanding C to share one runtime library.
 - [x] Freeze `eco-arabic-text-corpus-v1` as logical input plus expected cursor,
       selection, grapheme, bidi, shaping, wrapping, clipboard, and path results.
 - [x] Make ArbSh the corpus owner and reference terminal implementation.
-- [ ] Consume applicable hosted fixtures in Qalam and Pyramid-Engine.
+- [x] Consume applicable hosted fixtures in Qalam and Pyramid-Engine.
 - [ ] Define an explicitly bounded framebuffer/console subset for PyramidOS
       after its existing Arabic console milestone opens.
 - [ ] Label unsupported Unicode/OpenType behavior honestly in each consumer;
@@ -419,7 +419,12 @@ at `f37a2aa`). Qalam's editor passes every grapheme case and every cursor and
 selection case except two it declares and keeps on purpose: backspace removes
 one mark, and an arrow key collapses a selection to its edge
 ([run 49528971587](https://github.com/OmarAglan/Qalam-IDE/actions/runs/49528971587)
-at `df3263a`). Pyramid-Engine has not consumed its cases yet.
+at `df3263a`). Pyramid-Engine's `Text.ArabicCorpus` passes 44 grapheme, cursor,
+selection, shaping, and bidi cases, including the lam-alef ligature and numbers
+ordered by a bounded UAX #9 subset, and declares one outside its owned subset:
+a caret never rests inside a cluster
+([run 49535368699](https://github.com/RuqoomTech/Pyramid-Engine/actions/runs/49535368699)
+at `2d8379e`; not yet in the lock, whose Pyramid-Engine pin stays at `5b7680d`).
 
 **Gate:** every consumer reports the same logical behavior for its declared
 subset, while renderer-specific pixel output remains independently validated.
