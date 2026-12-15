@@ -17,7 +17,8 @@ gates.
 5. **Deterministic dependency state.** Future packages use a committed lockfile,
    hashes, and no implicit lifecycle scripts.
 6. **PyramidOS gates remain authoritative.** No integration milestone may divert
-   its v0.9 boot, memory, storage, or VFS stabilization work.
+   its own milestone plan (today the 0.0.1 boot, memory, process, IPC, native
+   ABI, and first-window milestones).
 7. **A shell is not a compiler dependency.** ArbSh is the official Arabic shell
    direction, but Baa, Nazm, and Takween remain directly invokable tools.
 8. **Share contracts and corpora before runtime libraries.** Qalam, ArbSh,
@@ -42,7 +43,8 @@ gates.
 - [x] Record which Baa JSON/build contracts are implemented versus planned.
 - [x] Define the Baa/Nazm producer-consumer boundary and shadow admission gate.
 - [x] Record the PyramidOS i386 versus ecosystem x86-64 strategy decision as an
-      explicit post-v0.9 architecture gate.
+      explicit architecture gate. PyramidOS since moved to x86-64 (UEFI and
+      Limine, C++20), which closes it; the i386 kernel stays on `legacy-i386`.
 - [x] Add an umbrella lock snapshot and static consistency check.
 - [x] Add one hosted smoke command covering Baa QA, Takween build/run, Qalam
       tooling tests, and optional Nazm verification.
@@ -400,7 +402,8 @@ C++, Qt, and freestanding C to share one runtime library.
 - [x] Make ArbSh the corpus owner and reference terminal implementation.
 - [x] Consume applicable hosted fixtures in Qalam and Pyramid-Engine.
 - [ ] Define an explicitly bounded framebuffer/console subset for PyramidOS
-      after its existing Arabic console milestone opens.
+      after its Arabic console milestone opens (Arabic shaping in the kernel
+      console is outside PyramidOS 0.0.1).
 - [ ] Label unsupported Unicode/OpenType behavior honestly in each consumer;
       passing a bounded subset must not be described as full conformance.
 
@@ -870,14 +873,14 @@ the next gates are the separated SDK/tool environment and signed-registry tracks
 
 ## E5 — PyramidOS mixed-build experiment
 
-**Entry condition:** PyramidOS v0.9 gates pass and the architecture target
-decision is documented.
+**Entry condition:** PyramidOS's native ABI milestone (M5, spec 0006) is done,
+so a Baa module has a defined ABI to target. The architecture target is
+decided: PyramidOS adopted x86-64, so Baa, Nazm, and Takween need no i386/ELF32
+target and no hybrid.
 
 - [ ] Freeze entrypoint, calling convention, object format, sections, relocation,
       and forbidden runtime behavior.
-- [ ] Either support i386/ELF32 coherently across Baa/Nazm/Takween or adopt a
-      staged PyramidOS x86-64 migration; do not create an unowned hybrid target.
-- [ ] Link one pure, non-driver Baa module into the existing C/assembly kernel.
+- [ ] Link one pure, non-driver Baa module into the C++20 x86-64 kernel.
 - [ ] Build the image through a Takween OS profile and boot in QEMU.
 - [ ] Prove the final kernel has no hidden CRT/libc dependency.
 

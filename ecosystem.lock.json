@@ -358,24 +358,23 @@
       "id": "pyramidos",
       "path": "PyramidOS",
       "repository": "RuqoomTech/PyramidOS",
-      "version": "0.8.1",
-      "version_source": "docs/ROADMAP_L3_TACTICAL.md",
-      "revision": "e6f601dcb75d4981a6c785af5e0b5067f1e4f396",
+      "version": "0.0.1-in-development",
+      "version_source": "README.md",
+      "revision": "4366209fe690d6a44646273afa39ce8ae001db6a",
       "role": "deferred-freestanding-consumer",
       "pending_gates": [
-        "v0.9 boot memory storage and VFS gates",
-        "i386 versus x86-64 target decision"
+        "0.0.1 milestones M1-M6 and real-hardware release gate",
+        "Baa bindings from the native ABI IDL"
       ],
       "verification": {
-        "state": "deferred-outside-hosted-critical-path",
+        "state": "deferred-outside-hosted-critical-path-no-hosted-ci-local-pyr-check-gate-not-run-by-eco",
         "receipt": null
       },
       "provides": [
-        "pyramidos-i386-kernel-v0.8"
+        "pyramidos-x86-64-uefi-kernel-v0.0.1-m0"
       ],
       "consumes": [
-        "freestanding-v0-planned",
-        "i386-target-strategy-decision-required"
+        "freestanding-v0-planned"
       ]
     }
   ],
@@ -572,7 +571,7 @@
     {
       "id": "freestanding-v0",
       "owner": "baa",
-      "state": "planned-after-pyramidos-v0.9-gates",
+      "state": "planned-after-pyramidos-0.0.1-native-abi",
       "consumers": [
         "pyramidos"
       ]

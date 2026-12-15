@@ -268,7 +268,7 @@ Require-Match 'Takween/scripts/build_takween.ps1' '\$Version = "0\.1\.0"' 'Takwe
 Require-Match 'ArbSh/README.md' 'Current Version:\*\* 0\.9\.3\b' 'ArbSh 0.9.3 version'
 Require-Match 'Baa-Developer-Kit/scripts/Build-DeveloperKitInstaller.ps1' "ReleaseVersion = '0\.6\.0'" 'Baa Developer Kit 0.6.0 version'
 Require-Match 'Pyramid-Engine/CMakeLists.txt' 'project\(Pyramid VERSION 0\.6\.0' 'Pyramid Engine 0.6.0 version'
-Require-Match 'PyramidOS/docs/ROADMAP_L3_TACTICAL.md' 'Current Kernel:\*\* v0\.8\.1' 'PyramidOS 0.8.1 baseline'
+Require-Match 'PyramidOS/README.md' '\| Version \| 0\.0\.1 ' 'PyramidOS 0.0.1 version'
 
 $requiredDocs = @(
     'Baa/docs/ECOSYSTEM_BOUNDARIES.md',
@@ -283,7 +283,7 @@ $requiredDocs = @(
     'ArbSh/docs/ARBSH_HOST_V1.md',
     'Baa-Developer-Kit/docs/WINDOWS_INSTALLER_CONTRACT.md',
     'Pyramid-Engine/docs/ROADMAP.md',
-    'PyramidOS/docs/BAA_TAKWEEN_OS_INTEGRATION_PLAN.md'
+    'PyramidOS/docs/plan-0.0.1.md'
 )
 foreach ($doc in $requiredDocs) {
     Require-Path $doc
@@ -385,7 +385,7 @@ Require-Match 'ecosystem.lock.json' 'production-default-cross-platform-verified'
 Require-Match 'ArbSh/docs/ARBSH_HOST_V1.md' 'arbsh-host-v1' 'ArbSh host contract plan'
 Require-Match 'ECOSYSTEM_ROADMAP.md' 'eco-arabic-text-corpus-v1' 'shared Arabic interaction corpus plan'
 Require-Match 'Pyramid-Engine/docs/ROADMAP.md' 'Baa scripting admission gate' 'Pyramid Engine Baa scripting boundary'
-Require-Match 'PyramidOS/docs/BAA_TAKWEEN_OS_INTEGRATION_PLAN.md' 'i386/ELF32' 'Nazm target-strategy gap recorded in PyramidOS plan'
+Require-Match 'PyramidOS/README.md' 'x86-64, UEFI' 'PyramidOS x86-64 target that closes the i386 strategy gap'
 
 foreach ($accepted in $acceptedDrift) {
     Write-Host "Accepted drift: $accepted. Member-file assertions for it read the workspace tree, not the frozen pin." -ForegroundColor Yellow
