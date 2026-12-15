@@ -304,6 +304,12 @@ duplicating shell parsing or build semantics inside the IDE.
       (`c49665b`, unsigned, [run 49290978596](https://github.com/RuqoomTech/ArbSh/actions/runs/49290978596)),
       which the kit packages at `dd5d9e2` in
       [run 49292810534](https://github.com/OmarAglan/Baa-Developer-Kit/actions/runs/49292810534).
+      The console host's line editing and the terminal fixes that complete
+      `arbsh-host-v1` ship in
+      [v0.9.3](https://github.com/RuqoomTech/ArbSh/releases/tag/v0.9.3)
+      (`a8978e9`, unsigned, [run 49487533004](https://github.com/RuqoomTech/ArbSh/actions/runs/49487533004)),
+      which the kit packages at `708f32f` in
+      [run 49488230598](https://github.com/OmarAglan/Baa-Developer-Kit/actions/runs/49488230598).
 - [x] Make `تشغيل` invoke Baa single-file workflows and Takween projects through
       their public CLIs while preserving their exit codes and diagnostics.
       Single files compile with `baa -o` into a private temporary directory;
@@ -357,7 +363,7 @@ duplicating shell parsing or build semantics inside the IDE.
       pass on Windows and Linux
       ([run 49424373652](https://github.com/OmarAglan/Qalam-IDE/actions/runs/49424373652)),
       so ArbSh `89ee252` ticks gate item 3 and `arbsh-host-v1` is complete.
-      These ArbSh changes are unreleased; v0.9.2 does not contain them.
+      They ship in ArbSh v0.9.3.
 - [x] Package ArbSh independently; add it to Baa-Developer-Kit only after its
       standalone install/upgrade/repair/uninstall gates pass. ArbSh
       `0d36178` builds an Inno Setup installer with the shared Eco helpers
