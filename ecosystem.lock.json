@@ -250,7 +250,7 @@
         "Own eco-arabic-text-corpus-v1 as its reference terminal implementation (E2.3)"
       ],
       "verification": {
-        "state": "v0.9.3-released-cross-platform-ci-verified-arbsh-host-v1-complete-optional-kit-component",
+        "state": "v0.9.3-released-cross-platform-ci-verified-arbsh-host-v1-complete-default-kit-component",
         "receipt": {
           "run_url": "https://github.com/RuqoomTech/ArbSh/actions/runs/49487533004",
           "verified_revision": "a8978e99916adffd551e4c94022db9ac64f10d00",
@@ -298,16 +298,16 @@
       "repository": "OmarAglan/Baa-Developer-Kit",
       "version": "0.6.0",
       "version_source": "scripts/Build-DeveloperKitInstaller.ps1",
-      "revision": "708f32f8080f2721b95f75317d0fc6cb92366d01",
+      "revision": "e53cae39b7000087fadd2c93f5334182955e4b4b",
       "role": "offline-installer-orchestrator",
       "pending_gates": [
         "Authenticode signing chain"
       ],
       "verification": {
-        "state": "windows-ci-lifecycle-verified-optional-arbsh-signing-pending",
+        "state": "windows-ci-lifecycle-verified-default-arbsh-signing-pending",
         "receipt": {
-          "run_url": "https://github.com/OmarAglan/Baa-Developer-Kit/actions/runs/49488230598",
-          "verified_revision": "708f32f8080f2721b95f75317d0fc6cb92366d01",
+          "run_url": "https://github.com/OmarAglan/Baa-Developer-Kit/actions/runs/49502394989",
+          "verified_revision": "e53cae39b7000087fadd2c93f5334182955e4b4b",
           "verified_at": "2026-12-15"
         }
       },

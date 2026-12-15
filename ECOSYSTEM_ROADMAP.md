@@ -824,8 +824,10 @@ not a second owner of their installed files.
       standalone installer gate passes. The kit embeds ArbSh's own installer
       as an optional, unchecked task (`/MERGETASKS="arbsh"` when silent), and
       its lifecycle on a clean runner installs, probes, drives `تشغيل`, and
-      removes it (kit run 43209566204 at `035a9d8`). It joins the default set
-      only after all of E2.2 passes.
+      removes it (kit run 43209566204 at `035a9d8`). With all of E2.2 passed,
+      the task is checked by default since kit `e53cae3` (run 49502394989);
+      `/MERGETASKS="!arbsh"` deselects it and an upgrade keeps the earlier
+      choice.
 - [x] Give every tool installer and the kit one professional appearance
       (2026-11-12): Inno Setup's Windows 11 style follows the system light or
       dark theme without bevels and keeps each tool's artwork in both. All
