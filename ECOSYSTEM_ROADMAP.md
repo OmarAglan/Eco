@@ -311,7 +311,7 @@ duplicating shell parsing or build semantics inside the IDE.
       focused tests and all 195 ArbSh tests pass locally, and a Windows/Linux
       CI job runs real files and projects with the pinned Baa, Nazm, and
       Takween.
-- [ ] Add Qalam shell profiles and host the ArbSh CLI in its bottom terminal
+- [x] Add Qalam shell profiles and host the ArbSh CLI in its bottom terminal
       through PTY/ConPTY. Do not embed the Avalonia window in Qt. The pipe
       profile is done: Qalam `659893c` adds a shell button (system or
       ArbSh) whose choice is saved, runs `arbsh --interactive` from PATH or
@@ -347,8 +347,17 @@ duplicating shell parsing or build semantics inside the IDE.
       ([run 49280882911](https://github.com/OmarAglan/Qalam-IDE/actions/runs/49280882911)),
       so ArbSh `0aca748` ticks host gate items 5 and 6. The same commit adds
       ccache, a cached Qt, and superseded-run cancellation to Qalam's CI.
-      Remaining: PTY/ConPTY hosting, and Tab completion and full-screen
-      programs inside Qalam (gate item 3).
+      Qalam `6714cfc` runs the ArbSh profile on a pseudo-terminal (ConPTY on
+      Windows, forkpty on Linux) drawn by a libvterm view, so ArbSh edits its
+      own line; the system shell stays on pipes. ArbSh `2fe89c5` gives its
+      console host ArbSh.Terminal's history, Tab completion, multiline input,
+      and `Ctrl + C` line abandonment, redraws the prompt on resize, and no
+      longer relaunches into Windows Terminal under a host that sets `TERM`.
+      Qalam's `editsTheArbShLineInThePanel` and the four earlier panel tests
+      pass on Windows and Linux
+      ([run 49424373652](https://github.com/OmarAglan/Qalam-IDE/actions/runs/49424373652)),
+      so ArbSh `89ee252` ticks gate item 3 and `arbsh-host-v1` is complete.
+      These ArbSh changes are unreleased; v0.9.2 does not contain them.
 - [x] Package ArbSh independently; add it to Baa-Developer-Kit only after its
       standalone install/upgrade/repair/uninstall gates pass. ArbSh
       `0d36178` builds an Inno Setup installer with the shared Eco helpers
@@ -360,14 +369,16 @@ duplicating shell parsing or build semantics inside the IDE.
       no leftover file, key, or PATH entry in
       [run 43206585037](https://github.com/RuqoomTech/ArbSh/actions/runs/43206585037).
       Unsigned by decision. Kit admission is tracked under E4.3.
-- [ ] Pass Arabic paths, spaces, long paths, multiline input, history,
+- [x] Pass Arabic paths, spaces, long paths, multiline input, history,
       completion, cancellation, nested processes, and interactive Baa/Takween
       workflows on Windows and Linux. Standalone ArbSh.Terminal now has
       persistent Up/Down history, Tab completion of Arabic command names and
       paths, and multiline input (open quote or bracket, trailing `|`, or
       `Shift + Enter`), verified with the rest of the suite in
       [run 44065312379](https://github.com/RuqoomTech/ArbSh/actions/runs/44065312379)
-      at ArbSh `6f092a7`. Remaining: the same checks inside Qalam.
+      at ArbSh `6f092a7`. Inside Qalam the same checks pass through its
+      pseudo-terminal on Windows and Linux
+      ([run 49424373652](https://github.com/OmarAglan/Qalam-IDE/actions/runs/49424373652)).
 
 **Gate:** the same ArbSh session can build and run a Takween project standalone
 and inside Qalam on Windows/Linux, with equivalent output and no surviving

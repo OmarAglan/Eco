@@ -246,7 +246,7 @@
       "revision": "c49665b5d9db5da7a741e8ac726796f5207266c7",
       "role": "arabic-first-shell-and-terminal-host",
       "pending_gates": [
-        "arbsh-host-v1 gate item 3 inside Qalam: PTY/ConPTY hosting for Tab completion, resize, and full-screen programs"
+        "Release the console line editor that meets arbsh-host-v1 gate item 3 (ArbSh 2fe89c5, verified in Qalam 6714cfc CI run 49424373652); v0.9.2 at this pin does not contain it"
       ],
       "verification": {
         "state": "v0.9.2-released-cross-platform-ci-verified-host-cancellation-optional-kit-component",
