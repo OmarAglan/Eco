@@ -358,20 +358,22 @@
       "id": "pyramidos",
       "path": "PyramidOS",
       "repository": "RuqoomTech/PyramidOS",
-      "version": "0.0.1-in-development",
+      "version": "0.0.1",
       "version_source": "README.md",
-      "revision": "55f524eb5649eb6d1c24c40a7d7cd888359c64bc",
+      "revision": "6fbbe88f6121e3339c2205a7df6ae151138373fa",
+      "pin_policy": "frozen",
+      "pin_note": "Frozen deliberately: this revision is the PyramidOS v0.0.1 release tag, the first with the finished native ABI. PyramidOS develops 0.0.2 past it, which is expected and is not a defect. Re-pin at the next PyramidOS release tag, or when the freestanding-v0 experiment needs a newer revision.",
       "role": "deferred-freestanding-consumer",
       "pending_gates": [
-        "0.0.1 milestones M1-M6 and real-hardware release gate",
+        "freestanding-v0 admission by a Baa module in a mixed kernel build",
         "Baa bindings from the native ABI IDL"
       ],
       "verification": {
-        "state": "deferred-outside-hosted-critical-path-no-hosted-ci-local-pyr-check-gate-not-run-by-eco",
+        "state": "released-v0.0.1-outside-hosted-critical-path-no-hosted-ci-local-pyr-check-gate-not-run-by-eco",
         "receipt": null
       },
       "provides": [
-        "pyramidos-x86-64-uefi-kernel-v0.0.1-m0"
+        "pyramidos-x86-64-uefi-kernel-v0.0.1"
       ],
       "consumes": [
         "freestanding-v0-planned"

@@ -883,10 +883,10 @@ the next gates are the separated SDK/tool environment and signed-registry tracks
 
 ## E5 — PyramidOS mixed-build experiment
 
-**Entry condition:** PyramidOS's native ABI milestone (M5, spec 0006) is done,
-so a Baa module has a defined ABI to target. The architecture target is
-decided: PyramidOS adopted x86-64, so Baa, Nazm, and Takween need no i386/ELF32
-target and no hybrid.
+**Entry condition (met 2026-12-25 by PyramidOS `v0.0.1`):** PyramidOS's native
+ABI milestone (M5, spec 0006) is done, so a Baa module has a defined ABI to
+target. The architecture target is decided: PyramidOS adopted x86-64, so Baa,
+Nazm, and Takween need no i386/ELF32 target and no hybrid.
 
 - [ ] Freeze entrypoint, calling convention, object format, sections, relocation,
       and forbidden runtime behavior.

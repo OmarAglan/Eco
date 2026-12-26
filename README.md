@@ -12,7 +12,7 @@ Eco is the integration workspace for nine independently released projects:
 | [ArbSh](https://github.com/RuqoomTech/ArbSh) | Arabic-first shell and standalone terminal host | 0.8.1-alpha |
 | [Baa-Developer-Kit](https://github.com/OmarAglan/Baa-Developer-Kit) | Offline installer orchestration and release manifest owner | 0.6.0 candidate |
 | [Pyramid-Engine](https://github.com/RuqoomTech/Pyramid-Engine) | Arabic-capable native runtime and future Baa scripting consumer | 0.6.0-pre-alpha |
-| [PyramidOS](https://github.com/RuqoomTech/PyramidOS) | Experimental freestanding consumer and long-term systems testbed | 0.0.1 in development (x86-64 rewrite) |
+| [PyramidOS](https://github.com/RuqoomTech/PyramidOS) | Experimental freestanding consumer and long-term systems testbed | 0.0.1 (x86-64 rewrite) |
 
 The projects remain separate repositories. This directory owns only their shared
 compatibility snapshot, integration roadmap, and cross-project verification.
@@ -50,7 +50,7 @@ hosted toolchain. Pyramid-Engine keeps CMake and its C++ reference runtime until
 Baa has explicit hosted embedding, FFI, debugger, and hot-reload contracts.
 PyramidOS remains outside the hosted critical path. It was rebuilt as an
 x86-64 UEFI kernel in C++20 (the i386 0.8.1 kernel lives on its `legacy-i386`
-branch), and its own 0.0.1 milestones gate it. Its first integration is a tiny
+branch) and released 0.0.1 on 2026-12-25. Its first integration is a tiny
 mixed C++/Baa object experiment, not a kernel rewrite and not a .NET/Avalonia
 port of ArbSh.
 
