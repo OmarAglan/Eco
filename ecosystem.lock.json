@@ -46,7 +46,7 @@
       "repository": "OmarAglan/Baa",
       "version": "0.6.0",
       "version_source": "CMakeLists.txt",
-      "revision": "87514c6bb3189c5db3527fa54dc80d1db81f27c2",
+      "revision": "f64b86b5f45ef1868f3c420e86a544bf11b38a34",
       "role": "language-compiler-stdlib-contract-owner",
       "pending_gates": [
         "Authenticode-signed Windows installer"
@@ -54,9 +54,9 @@
       "verification": {
         "state": "v0.6.0-released-unsigned-cross-platform-ci-and-clean-machine-verified",
         "receipt": {
-          "run_url": "https://github.com/OmarAglan/Baa/actions/runs/43211063686",
-          "verified_revision": "87514c6bb3189c5db3527fa54dc80d1db81f27c2",
-          "verified_at": "2026-11-12"
+          "run_url": "https://github.com/OmarAglan/Baa/actions/runs/52491622072",
+          "verified_revision": "f64b86b5f45ef1868f3c420e86a544bf11b38a34",
+          "verified_at": "2026-12-29"
         }
       },
       "provides": [
